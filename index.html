@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buena Vista Barber Club | Vila Madalena - SP</title>
+  <meta name="description" content="Buena Vista Barber Club na Vila Madalena. Estilo clássico de clube de cavalheiros com serviços premium de barba, cabelo, cafeteria e bem-estar.">
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions">
+    <a href="https://wa.me/5511982043516" target="_blank" class="floating-btn floating-whatsapp" id="whatsapp-float" aria-label="Fale conosco no WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+      <span class="floating-tooltip">WhatsApp</span>
+    </a>
+    <a href="https://www.trinks.com/buenavistabarberclub" target="_blank" class="floating-btn floating-trinks" id="trinks-float" aria-label="Agende via Trinks">
+      <i class="far fa-calendar-alt"></i>
+      <span class="floating-tooltip">Agendar Trinks</span>
+    </a>
+  </div>
+
+  <!-- Header Section -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="logo-wrapper" id="header-logo-link">
+        <img src="assets/images/logo.png" alt="Buena Vista Logo">
+      </a>
+      
+      <button class="mobile-toggle" aria-label="Abrir menu" id="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav>
+        <ul>
+          <li><a href="#hero" id="nav-home">Home</a></li>
+          <li><a href="#sobre" id="nav-about">Sobre</a></li>
+          <li><a href="#servicos" id="nav-services">Serviços</a></li>
+          <li><a href="#galeria" id="nav-gallery">Galeria</a></li>
+          <li><a href="#contato" id="nav-contact">Contato</a></li>
+          <li><a href="https://www.trinks.com/buenavistabarberclub" target="_blank" class="nav-cta" id="nav-cta-book">Reservar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero" style="background-image: url('assets/images/background_topo.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">Vila Madalena • São Paulo</span>
+      <h1>Buena Vista <br><span>Barber Club</span></h1>
+      <p>Um clube exclusivo criado para homens que valorizam o cuidado pessoal, a tradição das navalhas clássicas e uma boa dose de sofisticação.</p>
+      <a href="https://www.trinks.com/buenavistabarberclub" target="_blank" class="btn-luxury" id="hero-cta">
+        <i class="far fa-calendar-check"></i> Agende Seu Horário
+      </a>
+    </div>
+  </section>
+
+  <!-- About Us Section (Editorial Layout) -->
+  <section id="sobre" class="section-bg-dark">
+    <div class="container">
+      
+      <!-- Editorial Row 1 -->
+      <div class="editorial-row">
+        <div class="editorial-text" data-animate>
+          <span class="section-tag">A Experiência</span>
+          <h3>Tradição e <span>Estilo Singular</span></h3>
+          <p>
+            Localizado no coração pulsante da Vila Madalena, o Buena Vista Barber Club vai muito além de uma simples barbearia. É um ponto de encontro, um espaço de descompressão onde o cavalheiro moderno encontra o refúgio ideal na correria de São Paulo.
+          </p>
+          <p>
+            Nossa equipe de especialistas domina as técnicas clássicas da barbearia internacional e as novas tendências de visuais urbanos. Aqui, cada detalhe é planejado para que você se sinta em casa.
+          </p>
+        </div>
+        <div class="editorial-img-wrapper" data-animate>
+          <img src="assets/images/about_image_1.jpg" alt="Cuidado clássico de barba e cabelo">
+        </div>
+      </div>
+
+      <!-- Editorial Row 2 (Reverse) -->
+      <div class="editorial-row reverse">
+        <div class="editorial-text" data-animate>
+          <span class="section-tag">O Clube</span>
+          <h3>Cafeteria, Cerveja & <span>Sofisticação</span></h3>
+          <p>
+            Enquanto aguarda ou após o seu atendimento, desfrute de nosso serviço premium de bar. Oferecemos cafés selecionados, cervejas artesanais e uma curadoria especial de destilados em um ambiente acolhedor com decoração vintage.
+          </p>
+          <p class="editorial-quote">
+            "Não vendemos apenas cortes de cabelo ou barba. Oferecemos um momento de cuidado, auto-reflexão e conversa amigável em um verdadeiro clube."
+          </p>
+        </div>
+        <div class="editorial-img-wrapper" data-animate>
+          <img src="assets/images/about_image_2.jpg" alt="Ambiente vintage Buena Vista Barber Club">
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- Video Section -->
+  <section id="video" class="section-bg-deep">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Conheça o Club</span>
+        <h2 class="section-title">Assista ao <span>Nosso Vídeo</span></h2>
+        <p class="section-desc">Veja de perto o ambiente, a equipe e a experiência que preparamos para você.</p>
+      </div>
+      <div class="video-wrapper" data-animate>
+        <div class="video-embed">
+          <iframe 
+            data-video-id="odlHRxXv4Ck"
+            title="Institucional Buena Vista"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div style="text-align:center; margin-top:0.6rem;">
+          <a href="https://youtu.be/odlHRxXv4Ck" target="_blank" class="video-fallback hidden">Abrir no YouTube (caso o player não funcione)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section (Classic Menu Style) -->
+  <section id="servicos" class="section-bg-deep">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Nossa Carta</span>
+        <h2 class="section-title">Serviços & <span>Valores</span></h2>
+        <p class="section-desc">Cortes sob medida e tratamentos termais executados com produtos das melhores marcas mundiais.</p>
+      </div>
+
+      <div class="menu-grid" data-animate>
+        
+        <!-- Category: Corte -->
+        <div class="menu-category">
+          <h3>Cabelo</h3>
+          <div class="menu-list">
+            
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Corte Clássico / Fade</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">R$ 90</span>
+              </div>
+              <p class="menu-item-desc">Corte sob medida executado por profissionais especializados, com lavagem e finalização premium.</p>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Corte Infantil (até 12 anos)</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">R$ 75</span>
+              </div>
+              <p class="menu-item-desc">Atendimento paciente e cuidadoso para garantir o melhor visual e conforto dos pequenos.</p>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Acabamento / Pezinho</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">R$ 40</span>
+              </div>
+              <p class="menu-item-desc">Manutenção rápida do contorno do cabelo nas laterais e nuca para manter o visual limpo.</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Category: Barba -->
+        <div class="menu-category">
+          <h3>Barba</h3>
+          <div class="menu-list">
+            
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Barba Tradicional</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">R$ 75</span>
+              </div>
+              <p class="menu-item-desc">Terapia clássica com toalha quente, navalha e óleos essenciais para hidratação.</p>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Barboterapia Premium</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">R$ 90</span>
+              </div>
+              <p class="menu-item-desc">Experiência completa com esfoliação facial, massagem relaxante, toalha quente e óleos.</p>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Aparar Barba / Bigode</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">R$ 45</span>
+              </div>
+              <p class="menu-item-desc">Apenas ajuste de tamanho e contorno do design com máquina ou tesoura, sem navalha.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-top: 5rem;" data-animate>
+        <a href="https://www.trinks.com/buenavistabarberclub" target="_blank" class="btn-luxury" id="menu-booking-cta">
+          Fazer Reserva Pelo Trinks <i class="fas fa-external-link-alt" style="font-size: 0.8rem; margin-left: 0.3rem;"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section -->
+  <section id="galeria" class="section-bg-dark">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-tag">Portfólio</span>
+        <h2 class="section-title">Galeria de <span>Estilo</span></h2>
+        <p class="section-desc">Confira registros reais do nosso espaço, clientes e do trabalho feito diariamente por nossa equipe.</p>
+      </div>
+
+      <!-- Grid displaying 19 photos from assets -->
+      <div class="gallery-grid" data-animate>
+        <div class="gallery-item"><img src="assets/images/gallery_1.webp" alt="Visual clássico e bem cuidado"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_2.jpg" alt="Tratamento tradicional de barba"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_3.jpg" alt="Corte degradê fade moderno"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_4.jpg" alt="Detalhe do corte e finalização"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_5.webp" alt="Ambiente aconchegante barbearia"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_6.webp" alt="Barba desenhada com navalha"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_7.webp" alt="Corte clássico masculino de tesoura"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_8.jpg" alt="Profissional alinhando barba"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_9.jpg" alt="Visão geral das cadeiras de couro"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_10.webp" alt="Cuidado facial toalha quente"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_11.webp" alt="Corte de cabelo estilizado"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_12.jpg" alt="Finalização com secador e pomada"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_13.jpg" alt="Clientes conversando no lounge"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_14.jpg" alt="Detalhes decorativos vintage"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_15.webp" alt="Corte clássico pompadour"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_16.jpg" alt="Café gourmet para clientes"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_17.jpg" alt="Cervejas artesanais geladas"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_18.jpg" alt="Atendimento infantil especial"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+        <div class="gallery-item"><img src="assets/images/gallery_19.jpg" alt="Equipe Buena Vista Barber Club"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal">
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Fechar galeria"><i class="fas fa-times"></i></button>
+      <button class="lightbox-arrow prev" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+      <img src="" alt="" class="lightbox-img">
+      <button class="lightbox-arrow next" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <!-- Contact and Location Map Section -->
+  <section id="contato" class="section-bg-deep">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Contact Information column -->
+        <div class="contact-info" data-animate>
+          <span class="section-tag">Localização</span>
+          <h3>Onde Fica <span>o Club</span></h3>
+          <p class="contact-desc">Estamos localizados em um dos bairros mais charmosos e artísticos de São Paulo. Venha nos visitar e vivenciar a experiência.</p>
+          
+          <ul class="contact-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Endereço</strong>
+                <span>Rua Girassol, 228 - Vila Madalena, São Paulo - SP</span>
+              </div>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <strong>Contato / WhatsApp</strong>
+                <span>(11) 98204-3516</span>
+              </div>
+            </li>
+            <li>
+              <i class="far fa-clock"></i>
+              <div>
+                <strong>Horário de Funcionamento</strong>
+                <span>Segunda a Sexta: 10h às 20h<br>Sábado: 09h às 19h</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Vila Madalena Location Map Column (with glowing bronze frame and grayscale map filter) -->
+        <div class="map-wrapper" data-animate>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.291771120286!2d-46.689622985022375!3d-23.557924784685043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce57973c683b5d%3A0xe21f5be144dbfe0c!2sR.%20Girassol%2C%20228%20-%20Vila%20Madalena%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005433-000!5e0!3m2!1spt-BR!2sbr!4v1655000000000!5m2!1spt-BR!2sbr" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização do Buena Vista Barber Club no mapa da Vila Madalena">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <img src="assets/images/logo.png" alt="Buena Vista Logo">
+          <p>O Buena Vista Barber Club é a união perfeita da barbearia tradicional de alto nível com o conforto e sofisticação de um clube de cavalheiros.</p>
+          <div class="social-links">
+            <a href="https://instagram.com/buenavistabarberclub" target="_blank" class="social-link" id="social-instagram" aria-label="Siga-nos no Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com/buenavistabarberclub" target="_blank" class="social-link" id="social-facebook" aria-label="Siga-nos no Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-link" id="social-twitter" aria-label="Siga-nos no Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#hero" id="footer-link-home"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="#sobre" id="footer-link-about"><i class="fas fa-chevron-right"></i> Sobre Nós</a></li>
+            <li><a href="#servicos" id="footer-link-services"><i class="fas fa-chevron-right"></i> Serviços</a></li>
+            <li><a href="#galeria" id="footer-link-gallery"><i class="fas fa-chevron-right"></i> Galeria</a></li>
+            <li><a href="#contato" id="footer-link-contact"><i class="fas fa-chevron-right"></i> Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contatos</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/5511982043516" target="_blank"><i class="fas fa-phone-alt"></i> (11) 98204-3516</a></li>
+            <li><a href="#" style="pointer-events: none;"><i class="far fa-envelope"></i> contato@buenavistabarberclub.com</a></li>
+            <li><a href="#" style="pointer-events: none;"><i class="fas fa-map-marker-alt"></i> Vila Madalena, São Paulo - SP</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Buena Vista Barber Club. Todos os direitos reservados. Design e desenvolvimento premium focados em conversão.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
